@@ -20,5 +20,5 @@ soundfile>=0.14.0  # для работы с аудио файлами
 
 # Переводы и NLP
 googletrans>=4.0.2  # для перевода
-openai>=3.50.0        # для GPT API
-transformers>=5.22.2  # для NLP задач
+openai>=3.60.0        # для GPT API
+transformers>=5.24.1  # для NLP задач
